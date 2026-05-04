@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# ML/Weights
+*.engine
+*.mlx
+*.onnx
+weights/
+engine/
+
+# C++
+build/
+*.o
+*.a
+*.so
+server/mac_server
+server/nvidia_server
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
